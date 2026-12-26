@@ -1,4 +1,3 @@
-mod emit;
 pub mod parse;
 
 /// # mlog assembly parsing

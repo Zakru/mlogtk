@@ -1,5 +1,9 @@
 [workspace]
 resolver = "3"
 members = [
+    "lang",
     "sim",
 ]
+
+[workspace.dependencies]
+sim = { path = "./sim" }
